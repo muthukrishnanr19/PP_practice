@@ -16,10 +16,7 @@ public class Seclargest {
             else if (i<largest && second<i) {
                 second=i;
             }
-
-
         }
         System.out.println(second);
-
     }
 }
