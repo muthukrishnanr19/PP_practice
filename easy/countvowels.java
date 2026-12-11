@@ -1,4 +1,4 @@
-package PP_practice;
+package PP_practice.easy;
 
 public class countvowels {
     public static void main(String[] args) {
