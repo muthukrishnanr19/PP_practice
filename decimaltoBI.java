@@ -7,7 +7,7 @@ public class decimaltoBI {
         String ans="";
 
 
-        for(int i=0;0<num;i++){
+        for(int i =0;0<num;i++){
             result+=num%2;
             num/=2;
         }
